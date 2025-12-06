@@ -1,0 +1,8 @@
+requests
+sqlalchemy
+matplotlib
+termcolor
+pytest
+black
+ruff
+pylint

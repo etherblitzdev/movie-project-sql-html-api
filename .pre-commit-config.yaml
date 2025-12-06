@@ -1,0 +1,26 @@
+repos:
+  - repo: https://github.com/psf/black
+    rev: 24.10.0
+    hooks:
+      - id: black
+        args: [--check]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.9
+    hooks:
+      - id: ruff
+        args: [--fix, --ignore E501]  # ignore line length (Black enforces)
+
+  - repo: https://github.com/pre-commit/mirrors-pylint
+    rev: v3.2.6
+    hooks:
+      - id: pylint
+        args: [--disable=C0301]  # disable line length check
+
+  - repo: local
+    hooks:
+      - id: pytest
+        name: pytest
+        entry: pytest
+        language: system
+        pass_filenames: false

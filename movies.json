@@ -1,0 +1,98 @@
+{
+    "The Shawshank Redemption": {
+        "rating": 9.5,
+        "year": 1994
+    },
+    "Pulp Fiction": {
+        "rating": 8.8,
+        "year": 1994
+    },
+    "The Room": {
+        "rating": 3.6,
+        "year": 2003
+    },
+    "The Godfather": {
+        "rating": 9.2,
+        "year": 1972
+    },
+    "The Godfather: Part II": {
+        "rating": 9.0,
+        "year": 1974
+    },
+    "The Dark Knight": {
+        "rating": 9.0,
+        "year": 2008
+    },
+    "12 Angry Men": {
+        "rating": 8.9,
+        "year": 1957
+    },
+    "Everything Everywhere All At Once": {
+        "rating": 8.9,
+        "year": 2022
+    },
+    "Forrest Gump": {
+        "rating": 8.8,
+        "year": 1994
+    },
+    "Star Wars: Episode V": {
+        "rating": 8.7,
+        "year": 1980
+    },
+    "Paddington 2": {
+        "rating": 10.0,
+        "year": 2017
+    },
+    "Toy Story": {
+        "rating": 9.0,
+        "year": 1995
+    },
+    "The Emoji Movie": {
+        "rating": 2.2,
+        "year": 2017
+    },
+    "Cats": {
+        "rating": 1.4,
+        "year": 2019
+    },
+    "Jack and Jill": {
+        "rating": 1.0,
+        "year": 2011
+    },
+    "Batman & Robin": {
+        "rating": 3.2,
+        "year": 1997
+    },
+    "Transformers: Revenge of the Fallen": {
+        "rating": 4.6,
+        "year": 2009
+    },
+    "Suicide Squad": {
+        "rating": 5.3,
+        "year": 2016
+    },
+    "Venom": {
+        "rating": 6.2,
+        "year": 2018
+    },
+    "The Matrix": {
+        "rating": 8.7,
+        "year": 1999
+    },
+    "Avatar": {
+        "year": 2009,
+        "rating": 7.5
+    },
+    "The Beekeeper": {
+        "year": 2024,
+        "rating": 7.7
+    },
+    "The Astronaut": {
+        "year": 2025,
+        "rating": 4.3
+    },
+    "The Lord of the Rings: The Fellowship of the Ring": {
+        "year": 2001,
+        "rating": 9.6
+    }
+}
