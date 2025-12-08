@@ -98,16 +98,16 @@ Open in browser to view movie grid.
 
 
 ```zsh
-black .                                         
+**black .**                                        
 reformatted ~/movie-project-sql-plus-html-plus-api/movies.py
 
 All done! ✨ 🍰 ✨
 1 file reformatted, 4 files left unchanged.
 
-ruff check --fix .
+**ruff check --fix .**
 All checks passed!
 
-pylint movies.py movie_storage_sql.py
+**pylint movies.py movie_storage_sql.py**
 ************* Module movies
 movies.py:25:0: C0116: Missing function or method docstring (missing-function-docstring)
 movies.py:42:0: C0116: Missing function or method docstring (missing-function-docstring)
@@ -149,7 +149,7 @@ Run unit tests with:
 Pytest unit tests
 
 ```zsh
-pytest -v
+**pytest -v**
  ================= test session starts  ==================
 pytest-9.0.1, pluggy-1.6.0 -- ~/movie-project-sql-html-api-pyenv/bin/python3
 cachedir: .pytest_cache
