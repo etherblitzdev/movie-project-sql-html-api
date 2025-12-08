@@ -109,8 +109,11 @@ All done! ✨ 🍰 ✨
 ```zsh
 **ruff check --fix .**
 All checks passed!
+```
 
-**pylint movies.py movie_storage_sql.py**
+**Execute pylint on Project root folder files:**
+```zsh
+pylint movies.py movie_storage_sql.py
 ************* Module movies
 movies.py:25:0: C0116: Missing function or method docstring (missing-function-docstring)
 movies.py:42:0: C0116: Missing function or method docstring (missing-function-docstring)
