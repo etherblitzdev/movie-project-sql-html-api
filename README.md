@@ -96,14 +96,17 @@ Open in browser to view movie grid.
               
          ‣     Configure Ruff/Pylint to ignore style rules Black enforces (line length, etc.).
 
-
+**Execute black:**
 ```zsh
-**`black .`**                                        
+black .                                    
 reformatted ~/movie-project-sql-plus-html-plus-api/movies.py
 
 All done! ✨ 🍰 ✨
 1 file reformatted, 4 files left unchanged.
+```
 
+**Execute ruff:**
+```zsh
 **ruff check --fix .**
 All checks passed!
 
@@ -148,8 +151,10 @@ Run unit tests with:
 
 Pytest unit tests
 
+
+**Execute pytest:**
 ```zsh
-**pytest -v**
+pytest -v
  ================= test session starts  ==================
 pytest-9.0.1, pluggy-1.6.0 -- ~/movie-project-sql-html-api-pyenv/bin/python3
 cachedir: .pytest_cache
@@ -162,7 +167,7 @@ test_movies.py::test_delete_movie          PASSED             [ 75%]
 test_movies.py::test_add_movie_via_command PASSED             [100%]
 
  ================== 4 passed in 1.94s  ==================
-````
+```
 
 📌 Notes
 
