@@ -107,7 +107,7 @@ All done! ✨ 🍰 ✨
 
 **Execute ruff:**
 ```zsh
-**ruff check --fix .**
+ruff check --fix .
 All checks passed!
 ```
 
