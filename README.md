@@ -98,7 +98,7 @@ Open in browser to view movie grid.
 
 
 ```zsh
-**black .**                                        
+**`black .`**                                        
 reformatted ~/movie-project-sql-plus-html-plus-api/movies.py
 
 All done! ✨ 🍰 ✨
